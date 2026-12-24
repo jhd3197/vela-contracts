@@ -8,6 +8,7 @@
     "surface-v1.schema.json",
     "docs/COMPANIONS.md",
     "docs/SURFACES.md",
+    "docs/SYSTEM.md",
     "README.md"
   ],
   "exports": {

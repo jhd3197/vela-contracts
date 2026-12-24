@@ -4,6 +4,9 @@
 
 ### Added
 
+- Documented optional service discovery for protocol 1 and the limits of local
+  text imports in SDK apps.
+
 - **`connection.selfHosted`: the owner supplies the address.** An http
   connection can declare `selfHosted: true`. `baseUrl` stays required as the
   placeholder/default, and the owner sets the real address in the host at
